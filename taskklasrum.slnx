@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/00.Core/">
+    <Project Path="Core/Core.csproj" />
+  </Folder>
+  <Folder Name="/01.Entities/">
+    <Project Path="01.Entities/Entity/Entity.csproj" />
+  </Folder>
+  <Folder Name="/02.DAL/">
+    <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
+  </Folder>
+  <Folder Name="/03.BLL/">
+    <Project Path="Bll/Bll.csproj" />
+  </Folder>
+  <Project Path="TaskApi/TaskApi.csproj" />
+  <Project Path="TaskMVC/TaskMVC.csproj" />
+</Solution>

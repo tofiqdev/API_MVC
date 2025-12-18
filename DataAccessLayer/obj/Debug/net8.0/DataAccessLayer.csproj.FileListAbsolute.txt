@@ -1,0 +1,17 @@
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.deps.json
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.runtimeconfig.json
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\bin\Debug\net8.0\Entity.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\bin\Debug\net8.0\Entity.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfo.cs
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAcce.E67BD773.Up2Date
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\refint\DataAccessLayer.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.genruntimeconfig.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\DataAccessLayer\obj\Debug\net8.0\ref\DataAccessLayer.dll

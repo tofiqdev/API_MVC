@@ -1,0 +1,17 @@
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\bin\Debug\net8.0\Bll.deps.json
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\bin\Debug\net8.0\Bll.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\bin\Debug\net8.0\Bll.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\bin\Debug\net8.0\DataAccessLayer.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\bin\Debug\net8.0\Entity.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\bin\Debug\net8.0\DataAccessLayer.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\bin\Debug\net8.0\Entity.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.csproj.AssemblyReference.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.AssemblyInfoInputs.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.AssemblyInfo.cs
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.csproj.CoreCompileInputs.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.csproj.Up2Date
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\refint\Bll.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\Bll.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\Bll\obj\Debug\net8.0\ref\Bll.dll

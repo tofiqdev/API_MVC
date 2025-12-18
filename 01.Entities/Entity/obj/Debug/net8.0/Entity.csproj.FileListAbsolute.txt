@@ -1,0 +1,11 @@
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\bin\Debug\net8.0\Entity.deps.json
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\bin\Debug\net8.0\Entity.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\bin\Debug\net8.0\Entity.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\Entity.AssemblyInfoInputs.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\Entity.AssemblyInfo.cs
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\Entity.csproj.CoreCompileInputs.cache
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\Entity.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\refint\Entity.dll
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\Entity.pdb
+C:\Users\OnOff-06122024\source\repos\taskklasrum\01.Entities\Entity\obj\Debug\net8.0\ref\Entity.dll
